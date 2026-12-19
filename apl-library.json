@@ -1,0 +1,20 @@
+{
+  "name": "rapidbm25",
+  "package": "rapidbm25",
+  "version": "1.0.0",
+  "title": "مكتبة rapidbm25 للغة APL",
+  "description": "مكتبة rapidbm25 للغة APL. كلمات عربية للغة APL تلف حزمة rapidbm25.",
+  "entry": "rapidbm25_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rapidbm25"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rapidbm25"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rapidbm25"
+}
